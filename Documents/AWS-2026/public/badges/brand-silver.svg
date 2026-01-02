@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Silver badge">
+  <defs>
+    <linearGradient id="s1" x1="0" x2="1">
+      <stop offset="0%" stop-color="#F3F4F6" />
+      <stop offset="100%" stop-color="#E6E7E9" />
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="54" r="44" fill="url(#s1)" stroke="#A0A8B0" stroke-width="3" />
+  <g transform="translate(0,6)" fill="#374151">
+    <path d="M60 38c6 0 11 5 13 10 2 6 8 9 8 9s-6 2-9 6c-3 4-6 10-13 10s-10-6-13-10c-3-4-9-6-9-6s6-3 8-9c2-5 7-10 13-10z"/>
+  </g>
+  <text x="60" y="104" font-family="Inter, sans-serif" font-size="10" text-anchor="middle" fill="#222">Silver Sponsor</text>
+</svg>

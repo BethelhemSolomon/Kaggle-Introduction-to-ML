@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Bronze badge">
+  <defs>
+    <linearGradient id="b1" x1="0" x2="1">
+      <stop offset="0%" stop-color="#F8C78A" />
+      <stop offset="100%" stop-color="#E07A2C" />
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="54" r="44" fill="url(#b1)" stroke="#B65A1A" stroke-width="3" />
+  <g transform="translate(0,6)" fill="#5A2D0B">
+    <path d="M60 40c5 0 9 4 11 8 2 5 7 8 7 8s-5 2-7 5c-2 3-5 8-11 8s-9-5-11-8c-2-3-7-5-7-5s5-3 7-8c2-4 6-8 11-8z"/>
+  </g>
+  <text x="60" y="104" font-family="Inter, sans-serif" font-size="10" text-anchor="middle" fill="#3a1e0a">Bronze Sponsor</text>
+</svg>

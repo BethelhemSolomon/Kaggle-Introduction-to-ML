@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Platinum badge">
+  <defs>
+    <linearGradient id="p1" x1="0" x2="1">
+      <stop offset="0%" stop-color="#E9D5FF" />
+      <stop offset="100%" stop-color="#D8B4FF" />
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="54" r="44" fill="url(#p1)" stroke="#B794F4" stroke-width="3" />
+  <g transform="translate(0,6)" fill="#3C136F">
+    <path d="M60 40c8 0 14 6 16 12 3 8 10 12 10 12s-8 3-12 8c-4 5-7 13-16 13s-12-8-16-13c-4-5-12-8-12-8s7-4 10-12c2-6 8-12 16-12z"/>
+  </g>
+  <text x="60" y="104" font-family="Inter, sans-serif" font-size="10" text-anchor="middle" fill="#1b0b2c">Platinum Sponsor</text>
+</svg>
